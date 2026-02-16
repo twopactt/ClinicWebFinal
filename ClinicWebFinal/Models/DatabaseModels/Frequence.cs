@@ -1,0 +1,13 @@
+﻿using System;
+using System.Collections.Generic;
+
+namespace ClinicWebFinal.fModels;
+
+public partial class Frequence
+{
+    public int Id { get; set; }
+
+    public string Name { get; set; } = null!;
+
+    public virtual ICollection<Prescription> Prescriptions { get; set; } = new List<Prescription>();
+}
